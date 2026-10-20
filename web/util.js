@@ -509,7 +509,12 @@ class JDCN_LoadImageF {
         this.images = {}
 
         this.attachDialog()
-        this.setupJDCNFileInput()
+        // @FLOYO: This setup is breaking the drop file functionality from
+        // Comfy Core. This node is old an didn't get updated for more than
+        // a year. Up to Comfy Frontend 1.42.3 this setup is still working.
+        //
+        // this.setupJDCNFileInput()
+        // @FLOYO END -----------------------------------------------------
     }
 
     onNodeAdded(node) {
